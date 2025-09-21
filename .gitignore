@@ -10,3 +10,5 @@ wheels/
 .venv
 .claude
 uv.lock
+.ipynb_checkpoints/ml_class_slides-checkpoint.ipynb
+.ipynb_checkpoints/README-checkpoint.md
